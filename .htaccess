@@ -1,0 +1,5 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # If accessed with /rendi/ prefix under virtual host, strip the prefix
+    RewriteRule ^rendi/(.*)$ $1 [L,QSA]
+</IfModule>
